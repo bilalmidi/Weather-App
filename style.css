@@ -1,0 +1,95 @@
+*{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+            min-height:100vh;
+
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+
+            background:linear-gradient(135deg,#4facfe,#00f2fe);
+        }
+
+        .formulaire{
+            display:flex;
+            gap:15px;
+            margin-bottom:30px;
+        }
+
+        .inputcity{
+            width:300px;
+            padding:15px;
+
+            font-size:1.3rem;
+            border:none;
+            border-radius:12px;
+            outline:none;
+        }
+
+        .subutton{
+            padding:15px 25px;
+
+            font-size:1.2rem;
+            font-weight:bold;
+
+            border:none;
+            border-radius:12px;
+
+            background:#222;
+            color:white;
+
+            cursor:pointer;
+            transition:.3s;
+        }
+
+        .subutton:hover{
+            background:#444;
+            transform:scale(1.05);
+        }
+
+        .card{
+            width:380px;
+
+            background:linear-gradient(180deg,#ff9a44,#ffdd55);
+
+            border-radius:20px;
+
+            padding:30px;
+
+            text-align:center;
+
+            box-shadow:0 10px 25px rgba(0,0,0,.25);
+        }
+
+        .citydisplay{
+            font-size:2.4rem;
+            margin-bottom:15px;
+        }
+
+        .temp{
+            font-size:3rem;
+            font-weight:bold;
+        }
+
+        .humidity,
+        .description,
+        .emoji,
+        .error{
+            margin-top:15px;
+            font-size:1.2rem;
+        }
+
+        .emoji{
+            font-size:4rem;
+        }
+
+        .error{
+            color:#c40000;
+            font-weight:bold;
+        }
